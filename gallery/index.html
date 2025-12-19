@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cinematic Image Gallery</title>
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Rajdhani:wght@500;600;700&family=Urbanist:wght@400;500;600&display=swap"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="experience">
+      <section class="scene scene-hero">
+        <div class="hero-copy">
+          <span class="eyebrow" data-animate="fade-up"
+            >the Mind behind the frames</span
+          >
+          <h1 data-animate="fade-up">
+            Unyielding in vision. Entirely unapologetic. <br />Power never asks
+            politely.
+          </h1>
+          <p data-animate="fade-up">
+            This gallery is not a battleground—it is a campaign. Every image
+            makes its case. Every pixel knows its duty. You are not here to
+            admire art; you are here to understand a legacy forged by
+            discipline, intent, and stubborn ambition.
+          </p>
+          <div class="hero-quote" data-animate="fade-up">
+            "I do not chase greatness. I negotiate with it—and it usually
+            agrees."- Shyam Dixit
+          </div>
+        </div>
+        <div class="hero-portrait" data-animate="float-in">
+          <div class="portrait-frame">
+            <img
+              src="images/owner/portrait.jpeg"
+              alt="Portrait of the gallery creator"
+            />
+            <div class="portrait-glow"></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="scene scene-story">
+        <div class="story-content">
+          <h2 data-animate="fade-up">The Image Gallery Experience</h2>
+          <p data-animate="fade-up">
+            This gallery is a manifesto in motion. It records obsession,
+            restraint, and the long march toward mastery. Each collection is
+            designed to provoke thought and remind you that excellence is not
+            accidental—it is chosen daily.
+          </p>
+          <div class="story-grid">
+            <div class="story-card" data-animate="fade-up">
+              <h3>What it represents</h3>
+              <p>
+                A record of resolve. These visuals reflect a mind that finds
+                mediocrity tedious and prefers to reshape reality with
+                conviction rather than noise.
+              </p>
+            </div>
+            <div class="story-card" data-animate="fade-up">
+              <h3>Tools of the craft</h3>
+              <p>
+                Built by hand—vanilla JavaScript, CSS Grid, and motion timed
+                like a well-played move in the small council. Precision, without
+                compromise.
+              </p>
+            </div>
+            <div class="story-card" data-animate="fade-up">
+              <h3>Source of truth</h3>
+              <p>
+                Images drawn from curated archives, commissioned work, and
+                original renders— chosen not for beauty alone, but for what they
+                say when no one is speaking.
+              </p>
+            </div>
+            <div class="story-card" data-animate="fade-up">
+              <h3>Emotion in every frame</h3>
+              <p>
+                Rage. Resolve. Victory. Every image carries a quiet pulse— an
+                emotion designed to stay with you long after the screen has gone
+                dark..
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="scene scene-assembly">
+        <div class="assembly-intro" data-animate="fade-up">
+          <h2>AVENGERS ASSEMBLE</h2>
+          <p>
+            Watch fragments of vision fall into line. Momentum gathers, frames
+            close ranks, and the story claims its shape.
+          </p>
+        </div>
+        <div id="assembly-grid" class="assembly-grid" aria-hidden="true"></div>
+      </section>
+
+      <section class="scene scene-gallery" id="scene-gallery">
+        <div class="gallery-inner">
+          <header class="gallery-header">
+            <h2 data-animate="fade-up">STRONGER THEN BEFORE</h2>
+            <p data-animate="fade-up">
+              The masterpiece now stands finished. Walk each realm, choose the
+              energy you seek, and study the stories quietly threaded through
+              every frame.
+            </p>
+          </header>
+          <div class="control-panel">
+            <div class="search-container" data-animate="fade-up">
+              <input
+                type="text"
+                id="search-input"
+                placeholder="Track a mood, a legend, a myth..."
+              />
+            </div>
+            <div class="filter-buttons" data-animate="fade-up">
+              <button class="filter-btn active" data-filter="all">All</button>
+              <button class="filter-btn" data-filter="anime">Anime</button>
+              <button class="filter-btn" data-filter="virat">
+                Virat Kohli
+              </button>
+              <button class="filter-btn" data-filter="avengers">
+                Avengers
+              </button>
+              <button class="filter-btn" data-filter="dragons">Dragons</button>
+              <button class="filter-btn" data-filter="Protectors">Protectors</button>
+              <button class="filter-btn" data-filter="got">
+                Game of Thrones
+              </button>
+            </div>
+          </div>
+          <div class="gallery-grid" id="gallery" aria-live="polite"></div>
+        </div>
+      </section>
+    </main>
+
+    <div
+      id="cinematicOverlay"
+      class="cinematic-overlay"
+      role="dialog"
+      aria-modal="true"
+      aria-hidden="true"
+    >
+      <div class="overlay-message">
+        <span>WAKE UP TO THE REALITY</span>
+      </div>
+    </div>
+
+    <div id="imageModal" class="modal">
+      <span class="close" role="button" aria-label="Close preview"
+        >&times;</span
+      >
+      <img class="modal-content" id="modalImage" alt="Expanded view" />
+      <div id="caption"></div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
